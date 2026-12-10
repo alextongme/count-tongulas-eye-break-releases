@@ -3,14 +3,14 @@
     <channel>
         <title>Count Tongula's Eye Break</title>
         <item>
-            <title>Version 0.16.1</title>
-            <pubDate>Wed, 04 Nov 2026 10:00:46 -0500</pubDate>
-            <sparkle:version>0.16.1</sparkle:version>
-            <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
+            <title>Version 0.16.2</title>
+            <pubDate>Thu, 10 Dec 2026 18:45:55 -0500</pubDate>
+            <sparkle:version>0.16.2</sparkle:version>
+            <sparkle:shortVersionString>0.16.2</sparkle:shortVersionString>
             <enclosure
-                url="https://github.com/alextongme/count-tongulas-eye-break-releases/releases/download/v0.16.1/CountTongulasEyeBreak.dmg"
-                sparkle:edSignature="Ps2Lb8Hiz7VInwPupLxcc9HPclUalZxrQ45ArA6qSrPLqxkjeJT80B4txzQXBerEjBCPIDZVZ2FvEd3/MKrXCg=="
-                length="12427418"
+                url="https://github.com/alextongme/count-tongulas-eye-break-releases/releases/download/v0.16.2/CountTongulasEyeBreak.dmg"
+                sparkle:edSignature="Q0a74oXi8+HS95a/l+FmTjjvdzgUo7e2vqFmf1uVM95xzHT5IpGrawMoW3LLkEpqhvOt5AfVcDWwmXDadG9uDQ=="
+                length="12433747"
                 type="application/octet-stream"
             />
         </item>
