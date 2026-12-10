@@ -42,3 +42,7 @@ brew uninstall --cask count-tongulas-eye-break
 ```
 
 Add `--zap` to also remove the app's settings and its login item.
+
+## License
+
+[MIT](./LICENSE) for the files in this repository (the update feed and this README). The app's source code is not published here and is not covered.
