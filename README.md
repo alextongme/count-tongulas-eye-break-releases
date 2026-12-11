@@ -43,6 +43,8 @@ The Homebrew cask lives in [alextongme/homebrew-cask](https://github.com/alexton
 
 Updates come through Sparkle. The app asks `alextong.me/api/eye-break/appcast` for the feed, and that route fetches this repository's `appcast.xml` from GitHub's API rather than the raw file URL, so a new version shows up within about a minute instead of waiting out GitHub's cache. Each release in the feed carries an EdDSA signature. The app has the matching public key built in, so it refuses any download whose signature does not match, even if the feed itself were tampered with.
 
+Each update check is logged: the route stores a shortened hash of your IP address (not the address itself), the app version, the request's user agent and the time, keeping one row per hashed address that the next check overwrites. Those rows are used to count how many copies are in use and on which version. Turning off automatic update checks stops this, apart from any check you start yourself.
+
 ## Uninstall
 
 ```bash
